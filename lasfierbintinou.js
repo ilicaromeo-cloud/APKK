@@ -134,6 +134,27 @@ window.dateInsulaIubiriiReuniuni = `
 </div>
 
 
+<div class="item">
+  <img src="https://veziaici.net/wp-content/uploads/2026/09/las-fierbinti-sezonul-30-online-in-reluare-complet-din-2026-768x320.webp" alt="Las Fierbinti Sezonul 30 Episodul 20 Complet 23 Noiembrie 2026" />
+  <a href="https://vkvideo.ru/video_ext.php?oid=-234899898&id=456239561&hash=e1d2212faf16c8af&hd=4">Las Fierbinti Sezonul 30 Episodul 20 Complet 23 Noiembrie 2026</a>
+  <em>Distribuția păstrează nucleul care a devenit deja familiar telespectatorilor. Mihai Bobonete revine în rolul lui Bobiță, Adrian Văncică îl interpretează din nou pe Celentano, Constantin Diță este Giani, Cuzin Toma revine ca Firicel, iar Anca Dumitra o readuce pe ecran pe Gianina. Din distribuție fac parte și Mihai Rait, în rolul lui Dorel, Gheorghe Ifrim, Mirela Oprișor și alte personaje cunoscute ale serialului.</em>
+</div>
+
+
+<div class="item">
+  <img src="https://veziaici.net/wp-content/uploads/2026/09/las-fierbinti-sezonul-30-online-in-reluare-complet-din-2026-768x320.webp" alt="Las Fierbinti Sezonul 30 Episodul 21 Online 26 Noiembrie 2026" />
+  <a href="https://vkvideo.ru/video_ext.php?oid=-234899898&id=456239584&hash=f1976367c23c10c0&hd=4">Las Fierbinti Sezonul 30 Episodul 21 Online 26 Noiembrie 2026</a>
+  <em>Distribuția păstrează nucleul care a devenit deja familiar telespectatorilor. Mihai Bobonete revine în rolul lui Bobiță, Adrian Văncică îl interpretează din nou pe Celentano, Constantin Diță este Giani, Cuzin Toma revine ca Firicel, iar Anca Dumitra o readuce pe ecran pe Gianina. Din distribuție fac parte și Mihai Rait, în rolul lui Dorel, Gheorghe Ifrim, Mirela Oprișor și alte personaje cunoscute ale serialului.</em>
+</div>
+
+
+<div class="item">
+  <img src="https://veziaici.net/wp-content/uploads/2026/09/las-fierbinti-sezonul-30-online-in-reluare-complet-din-2026-768x320.webp" alt="Las Fierbinti Sezonul 30 Episodul 22 din 30 Noiembrie 2026" />
+  <a href="https://vkvideo.ru/video_ext.php?oid=-234899898&id=456239607&hash=1da55773d8f2914e&hd=4">Las Fierbinti Sezonul 30 Episodul 22 din 30 Noiembrie 2026</a>
+  <em>Distribuția păstrează nucleul care a devenit deja familiar telespectatorilor. Mihai Bobonete revine în rolul lui Bobiță, Adrian Văncică îl interpretează din nou pe Celentano, Constantin Diță este Giani, Cuzin Toma revine ca Firicel, iar Anca Dumitra o readuce pe ecran pe Gianina. Din distribuție fac parte și Mihai Rait, în rolul lui Dorel, Gheorghe Ifrim, Mirela Oprișor și alte personaje cunoscute ale serialului.</em>
+</div>
+
+
 
 
 
