@@ -19,6 +19,19 @@ https://link-inutil.com/video.mp4
 
 
 
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-name="Breaking Spencer Matthews (2026)"  tvg-logo="https://sitefilme.com/wp-content/uploads/2026/12/44810179.jpg" group-title="Filme 2026 VPN" tvg-description="În acest documentar Spencer acceptă provocarea supremă de anduranță: șapte triatlonuri pe distanță Ironman pe cele șapte continente în doar 21 de zile. Dar, pe măsură ce kilometrii se adună, provocarea depășește cu mult rezistența fizică. Înfruntându-și trecutul, relația cu alcoolul, pierderea fratelui și persoana care a fost ani de zile, Spencer e forțat să se întrebe de ce își forțează limitele. De la arșița teribilă până la apele înghețate ale Antarcticii, fiecare cursă îl poartă mai aproape de punctul în care poate ceda. Alături de bunul lui prieten Chris Taylor, Spencer face acest parcurs personal și palpitant de descoperire a suferinței, identității și transformării.",Breaking Spencer Matthews (2026)
+https://stf02.vip/139052/139052.m3u8?subtitles[]=Rom%C3%A2n%C4%83;ro;https://stf02.vip/139052/139052.vtt&overrideSubtitles=true&default_subtitle_language=ro
+#EXTINF:-1 tvg-name="The Man with the Bag – Omul cu desaga (2026)"  tvg-logo="https://sitefilme.com/wp-content/uploads/2026/12/16995302.jpg" group-title="Filme 2026 VPN" tvg-description="Când sacul magic al lui Moș Crăciun este furat, acesta apelează la lista celor neascultători pentru a-l găsi pe Vance, un fost hoț, care să-l ajute să-l recupereze.",The Man with the Bag – Omul cu desaga (2026)
+https://stf05.vip/139006/139006.m3u8?subtitles[]=Rom%C3%A2n%C4%83;ro;https://stf05.vip/139006/139006.vtt&overrideSubtitles=true&default_subtitle_language=ro
+#EXTINF:-1 tvg-name="The Night Driver (2026)"  tvg-logo="https://sitefilme.com/wp-content/uploads/2026/12/14538056.jpg" group-title="Filme 2026 VPN" tvg-description="Hurdis Matheson, un reprezentant de vânzări farmaceutice care călătorește în permanență, este disperat să se întoarcă acasă la soția sa, Cheryl, și la familie, după ce a supraviețuit unei confruntări cu un criminal psihopat, doar pentru a fi urmărit fără încetare de acesta pe tot cuprinsul țării.",The Night Driver (2026)
+https://stf03.vip/139116/139116.m3u8?subtitles[]=Rom%C3%A2n%C4%83;ro;https://stf03.vip/139116/139116.vtt&overrideSubtitles=true&default_subtitle_language=ro
 #EXTINF:-1 tvg-name="Whalefall – Whalefall: Contratimp în abis (2026)"  tvg-logo="https://sitefilme.com/wp-content/uploads/2026/11/28535715.jpg" group-title="Filme 2026 VPN" tvg-description="După moartea tatălui său (Josh Brolin), Jay Gardiner (Austin Abrams) pornește într-o scufundare în largul coastei centrale a Californiei, în căutarea rămășițelor acestuia. Însă căutarea sa ia o turnură dramatică atunci când este înghițit de un cașalot uriaș. Captiv în interiorul mamiferului marin și având oxigen pentru mai puțin de o oră, Jay este nevoit să lupte pentru supraviețuire. În această cursă contratimp, el descoperă că învățăturile transmise de tatăl său ar putea reprezenta singura lui șansă de a scăpa cu viață.",Whalefall – Whalefall: Contratimp în abis (2026)
 https://stf05.vip/138978/138978.m3u8?subtitles[]=Rom%C3%A2n%C4%83;ro;https://stf05.vip/138978/138978.vtt&overrideSubtitles=true&default_subtitle_language=ro
 #EXTINF:-1 tvg-name="7 Dogs (2026)"  tvg-logo="https://sitefilme.com/wp-content/uploads/2026/12/35512499.jpg" group-title="Filme 2026 VPN" tvg-description="Agentul Interpol Khalid Al-Azzazi își unește forțele cu Ghali Abu Dawood, membru al organizației criminale „7 Dogs”, pentru a combate traficul de droguri.",7 Dogs (2026)
