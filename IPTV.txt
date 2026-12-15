@@ -17,19 +17,19 @@ https://raw.githubusercontent.com/ilicaromeo-cloud/APKK/refs/heads/main/RDSLiveT
 
 
 #EXTINF:-1 tvg-id="" tvg-name="TVR 1" tvg-logo="https://i1.wp.com/www.tvr.ro/images/logo_stations_tvr1.png?resize=50" group-title="Romania",TVR 1
-https://thor1.syndula1.cfd/tevere1/usergendxl4cjlrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 OPR/131.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/tevere1/usergendxl4cjlrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 OPR/131.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="TVR.2.ro" tvg-name="TVR 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/TVR_2_2022_logo.png" group-title="Romania",TVR 2
-https://thor1.syndula1.cfd/tevere2/usergendxl6d4vnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/tevere2/usergendxl6d4vnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="TVR 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/TVR3_logo_2019.svg/960px-TVR3_logo_2019.svg.png" group-title="Romania",TVR 3
-https://thor1.syndula1.cfd/tevere3/usergenx4klq9qrnd.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/tevere3/usergenx4klq9qrnd.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="PRO TV" tvg-logo="https://www.orange.ro/images-102019/business/despre-noi/logo-protv.46b34d8d68004ee777a24bf1459cc8b26a8221610b7a95817d78c4fcd5dd5531.jpg" group-title="Romania",PRO TV
 https://ultra3.ronanx001.shop/porky/high/usergenx7240lrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://ultra3.ronanx001.shop/&verifypeer=false&Referer=https://ultra3.ronanx001.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="Antena 1" tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png" group-title="Romania",Antena 1
-https://alpha1.yozefina.cfd/ah1/usergenx304Jtlrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://alpha1.yozefina.cfd/&verifypeer=false&Referer=https://alpha1.yozefina.cfd/
+https://cdn.doqor1zuke.store/ahai/usergen980aq34rnd0aligql.htm|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.doqor1zuke.store/&verifypeer=false&Referer=https://cdn.doqor1zuke.store/
 
 #EXTINF:-1 tvg-id="" tvg-name="Kanal D" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/ChatGPT-Image-May-31-2026-11_44_11-AM.png" group-title="Romania",Kanal D
 https://arwen1.panaka001.cfd/canald/usergenxq0jl72l0rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://arwen1.panaka001.cfd/&verifypeer=false&Referer=https://arwen1.panaka001.cfd/
