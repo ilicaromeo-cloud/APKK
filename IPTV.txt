@@ -335,6 +335,795 @@ https://astra.emitv.ro/hls/emi/index.m3u8
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4_output_0.m3u8
 
 
+#EXTINF:-1 tvg-id="" tvg-name="⚽VOYO Sport 1 HD⚽" tvg-logo="" group-title="Canale Sport",⚽VOYO Sport 1 HD⚽
+https://zzytv.ddns.net/stream/VOYO-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="⚽VOYO Sport 1 HD⚽Backup⚽" tvg-logo="" group-title="Canale Sport",⚽VOYO Sport 1 HD⚽Backup⚽
+https://zzytv.ddns.net/stream/VOYO-Sport-1-HD-Backup.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="⚽Voyo Sport Live Event 1 HD⚽" tvg-logo="" group-title="Canale Sport",⚽Voyo Sport Live Event 1 HD⚽
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="⚽Voyo Sport Live Event 2 HD⚽" tvg-logo="" group-title="Canale Sport",⚽Voyo Sport Live Event 2 HD⚽
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="⚽Voyo Sport Live Event 3 HD⚽" tvg-logo="" group-title="Canale Sport",⚽Voyo Sport Live Event 3 HD⚽
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="⚽Voyo Sport Live Event 4 HD⚽" tvg-logo="" group-title="Canale Sport",⚽Voyo Sport Live Event 4 HD⚽
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="⚽Voyo Sport Live Event 5 HD⚽" tvg-logo="" group-title="Canale Sport",⚽Voyo Sport Live Event 5 HD⚽
+https://zzytv.ddns.net/stream/Voyo-Sport-Live-Event-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Digi Sport 1 HD" tvg-logo="" group-title="Canale Sport",RO Digi Sport 1 HD
+https://zzytv.ddns.net/stream/RO-Digi-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Digi Sport 2 HD" tvg-logo="" group-title="Canale Sport",RO Digi Sport 2 HD
+https://zzytv.ddns.net/stream/RO-Digi-Sport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Digi Sport 3 HD" tvg-logo="" group-title="Canale Sport",RO Digi Sport 3 HD
+https://zzytv.ddns.net/stream/RO-Digi-Sport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Digi Sport 4 HD" tvg-logo="" group-title="Canale Sport",RO Digi Sport 4 HD
+https://zzytv.ddns.net/stream/RO-Digi-Sport-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Prima Sport 1 HD" tvg-logo="" group-title="Canale Sport",RO Prima Sport 1 HD
+https://zzytv.ddns.net/stream/RO-Prima-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Prima Sport 2 HD" tvg-logo="" group-title="Canale Sport",RO Prima Sport 2 HD
+https://zzytv.ddns.net/stream/RO-Prima-Sport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Prima Sport 3 HD" tvg-logo="" group-title="Canale Sport",RO Prima Sport 3 HD
+https://zzytv.ddns.net/stream/RO-Prima-Sport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="RO Prima Sport 4 HD" tvg-logo="" group-title="Canale Sport",RO Prima Sport 4 HD
+https://zzytv.ddns.net/stream/RO-Prima-Sport-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: DIGI 4K" tvg-logo="" group-title="Canale Sport",UHD: DIGI 4K
+https://zzytv.ddns.net/stream/RO UHD-DIGI-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Prima 4K" tvg-logo="" group-title="Canale Sport",UHD: Prima 4K
+https://zzytv.ddns.net/stream/RO UHD-Prima-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Eurosport 4K" tvg-logo="" group-title="Canale Sport",UHD: Eurosport 4K
+https://zzytv.ddns.net/stream/RO UHD-Eurosport-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports News ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports News ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-News.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Premier League ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Premier League ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Premier-League.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Football ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Football ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Football.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Main Event ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Main Event ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Main-Event.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Action NFL ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Action NFL ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Action-NFL.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Mix ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Mix ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Mix.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Golf ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Golf ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Golf.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Cricket ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Cricket ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Cricket.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports F1 ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports F1 ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-F1.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Racing ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Racing ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Racing.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK Sky Sports Tennis ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK Sky Sports Tennis ᴴᴰ
+https://zzytv.ddns.net/stream/UK-Sky-Sports-Tennis.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK SKY Sports Plus ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK SKY Sports Plus ᴴᴰ
+https://zzytv.ddns.net/stream/UK-SKY-Sports-Plus.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK  TNT SPORT 1 ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK  TNT SPORT 1 ᴴᴰ
+https://zzytv.ddns.net/stream/UK-TNT-SPORT-1.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK  TNT SPORT 2 ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK  TNT SPORT 2 ᴴᴰ
+https://zzytv.ddns.net/stream/UK-TNT-SPORT-2.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK  TNT SPORT 3 ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK  TNT SPORT 3 ᴴᴰ
+https://zzytv.ddns.net/stream/UK-TNT-SPORT-3.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK  TNT SPORT 4 ᴴᴰ" tvg-logo="" group-title="Canale Sport",UK  TNT SPORT 4 ᴴᴰ
+https://zzytv.ddns.net/stream/UK-TNT-SPORT-4.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK BEIN SPORTS 1 HD" tvg-logo="" group-title="Canale Sport",UK BEIN SPORTS 1 HD
+https://zzytv.ddns.net/stream/UK-BEIN-SPORTS-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UK BEIN SPORTS 2 HD" tvg-logo="" group-title="Canale Sport",UK BEIN SPORTS 2 HD
+https://zzytv.ddns.net/stream/UK-BEIN-SPORTS-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Sky Sports 1 4K" tvg-logo="" group-title="Canale Sport",UHD: Sky Sports 1 4K
+https://zzytv.ddns.net/stream/UHD-Sky-Sports-1-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Sky Sports 2 4K" tvg-logo="" group-title="Canale Sport",UHD: Sky Sports 2 4K
+https://zzytv.ddns.net/stream/UHD-Sky-Sports-2-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Sky Sports F1 4K" tvg-logo="" group-title="Canale Sport",UHD: Sky Sports F1 4K
+https://zzytv.ddns.net/stream/UHD-Sky-Sports-F1-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Sky Sports Main Event 4K" tvg-logo="" group-title="Canale Sport",UHD: Sky Sports Main Event 4K
+https://zzytv.ddns.net/stream/UHD-Sky-Sports-Main-Event-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: TNT Sport Ultimate 4K" tvg-logo="" group-title="Canale Sport",UHD: TNT Sport Ultimate 4K
+https://zzytv.ddns.net/stream/UHD-TNT-Sport-Ultimate-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Big Ten Network 4K" tvg-logo="" group-title="Canale Sport",US Big Ten Network 4K
+https://zzytv.ddns.net/stream/US-Big-Ten-Network-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: SportsNet 4K" tvg-logo="" group-title="Canale Sport",UHD: SportsNet 4K
+https://zzytv.ddns.net/stream/UHD-SportsNet-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Canada TSN 4K" tvg-logo="" group-title="Canale Sport",UHD: Canada TSN 4K
+https://zzytv.ddns.net/stream/UHD-Canada-TSN-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: SportsNet One 4K" tvg-logo="" group-title="Canale Sport",UHD: SportsNet One 4K
+https://zzytv.ddns.net/stream/UHD-SportsNet-One-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: NESN.us 4K" tvg-logo="" group-title="Canale Sport",UHD: NESN.us 4K
+https://zzytv.ddns.net/stream/UHD-NESN-us-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Now Sports 1 4K" tvg-logo="" group-title="Canale Sport",UHD: Now Sports 1 4K
+https://zzytv.ddns.net/stream/UHD-Now-Sports-1-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Now Sports 2 4K" tvg-logo="" group-title="Canale Sport",UHD: Now Sports 2 4K
+https://zzytv.ddns.net/stream/UHD-Now-Sports-2-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: AstroSuperSport 4K" tvg-logo="" group-title="Canale Sport",UHD: AstroSuperSport 4K
+https://zzytv.ddns.net/stream/UHD-AstroSuperSport-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: HUB Premier 2 4K" tvg-logo="" group-title="Canale Sport",UHD: HUB Premier 2 4K
+https://zzytv.ddns.net/stream/UHD-HUB-Premier-2-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="UHD: BEIN SPORTS 4K" tvg-logo="" group-title="Canale Sport",UHD: BEIN SPORTS 4K
+https://zzytv.ddns.net/stream/UHD-BEIN-SPORTS-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Fox Sports 1 HD" tvg-logo="" group-title="Canale Sport",US Fox Sports 1 HD
+https://zzytv.ddns.net/stream/US-Fox-Sports-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Fox Sports 2 HD" tvg-logo="" group-title="Canale Sport",US Fox Sports 2 HD
+https://zzytv.ddns.net/stream/US-Fox-Sports-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US ESPN HD" tvg-logo="" group-title="Canale Sport",US ESPN HD
+https://zzytv.ddns.net/stream/US-ESPN-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US ESPN 2 HD" tvg-logo="" group-title="Canale Sport",US ESPN 2 HD
+https://zzytv.ddns.net/stream/US-ESPN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: ESPN NEWS HD" tvg-logo="" group-title="Canale Sport",US: ESPN NEWS HD
+https://zzytv.ddns.net/stream/US-ESPN-NEWS-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: FOX SOCCER PLUS HD" tvg-logo="" group-title="Canale Sport",US: FOX SOCCER PLUS HD
+https://zzytv.ddns.net/stream/US-FOX-SOCCER-PLUS-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US NBC Sports Network HD" tvg-logo="" group-title="Canale Sport",US NBC Sports Network HD
+https://zzytv.ddns.net/stream/US-NBC-Sports-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US NBCSN Premier League TV HD" tvg-logo="" group-title="Canale Sport",US NBCSN Premier League TV HD
+https://zzytv.ddns.net/stream/US-NBCSN-Premier-League-TV-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US NBC USA Network HD" tvg-logo="" group-title="Canale Sport",US NBC USA Network HD
+https://zzytv.ddns.net/stream/US-NBC-USA-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Peacock Network 1 HD" tvg-logo="" group-title="Canale Sport",US Peacock Network 1 HD
+https://zzytv.ddns.net/stream/US-Peacock-Network-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Peacock Network 2 HD" tvg-logo="" group-title="Canale Sport",US Peacock Network 2 HD
+https://zzytv.ddns.net/stream/US-Peacock-Network-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Peacock Network 3 HD" tvg-logo="" group-title="Canale Sport",US Peacock Network 3 HD
+https://zzytv.ddns.net/stream/US-Peacock-Network-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Peacock Network 4 HD" tvg-logo="" group-title="Canale Sport",US Peacock Network 4 HD
+https://zzytv.ddns.net/stream/US-Peacock-Network-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US Peacock Network 5 HD" tvg-logo="" group-title="Canale Sport",US Peacock Network 5 HD
+https://zzytv.ddns.net/stream/US-Peacock-Network-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS EXTRA HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS EXTRA HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-EXTRA-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS ESP HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS ESP HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-ESP-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS 3 HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS 3 HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS 4 HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS 4 HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS 5 HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS 5 HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS 6 HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS 6 HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-6-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US BEIN SPORTS 7 HD" tvg-logo="" group-title="Canale Sport",US BEIN SPORTS 7 HD
+https://zzytv.ddns.net/stream/US-BEIN-SPORTS-7-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: BIG TEN NETWORK HD" tvg-logo="" group-title="Canale Sport",US: BIG TEN NETWORK HD
+https://zzytv.ddns.net/stream/US-BIG-TEN-NETWORK-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: CBS Sports Network HD" tvg-logo="" group-title="Canale Sport",US: CBS Sports Network HD
+https://zzytv.ddns.net/stream/US-CBS-Sports-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: MSGSN Network HD" tvg-logo="" group-title="Canale Sport",US: MSGSN Network HD
+https://zzytv.ddns.net/stream/US-MSGSN-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: STADIUM HD" tvg-logo="" group-title="Canale Sport",US: STADIUM HD
+https://zzytv.ddns.net/stream/US-STADIUM-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: YES Network HD" tvg-logo="" group-title="Canale Sport",US: YES Network HD
+https://zzytv.ddns.net/stream/US-YES-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: NFL Network HD" tvg-logo="" group-title="Canale Sport",US: NFL Network HD
+https://zzytv.ddns.net/stream/US-NFL-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: NHL Network HD" tvg-logo="" group-title="Canale Sport",US: NHL Network HD
+https://zzytv.ddns.net/stream/US-NHL-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: MLB Network HD" tvg-logo="" group-title="Canale Sport",US: MLB Network HD
+https://zzytv.ddns.net/stream/US-MLB-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: NBA Network HD" tvg-logo="" group-title="Canale Sport",US: NBA Network HD
+https://zzytv.ddns.net/stream/US-NBA-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: WWE Network HD" tvg-logo="" group-title="Canale Sport",US: WWE Network HD
+https://zzytv.ddns.net/stream/US-WWE-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: UFC Network HD" tvg-logo="" group-title="Canale Sport",US: UFC Network HD
+https://zzytv.ddns.net/stream/US-UFC-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: The Fight Network HD" tvg-logo="" group-title="Canale Sport",US: The Fight Network HD
+https://zzytv.ddns.net/stream/US-The-Fight-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: FUBO Sports Network HD" tvg-logo="" group-title="Canale Sport",US: FUBO Sports Network HD
+https://zzytv.ddns.net/stream/US-FUBO-Sports-Network-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: fubo Sports Network Xtra HD" tvg-logo="" group-title="Canale Sport",US: fubo Sports Network Xtra HD
+https://zzytv.ddns.net/stream/US-fubo-Sports-Network-Xtra-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: fubo  Pay Per View HD" tvg-logo="" group-title="Canale Sport",US: fubo  Pay Per View HD
+https://zzytv.ddns.net/stream/US-fubo-Pay-Per-View-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: TUDN U.S.A HD" tvg-logo="" group-title="Canale Sport",US: TUDN U.S.A HD
+https://zzytv.ddns.net/stream/US-TUDN-U-S-A-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: Tennis Channel HD" tvg-logo="" group-title="Canale Sport",US: Tennis Channel HD
+https://zzytv.ddns.net/stream/US-Tennis-Channel-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: Golf Channel HD" tvg-logo="" group-title="Canale Sport",US: Golf Channel HD
+https://zzytv.ddns.net/stream/US-Golf-Channel-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: MotoGP HD" tvg-logo="" group-title="Canale Sport",US: MotoGP HD
+https://zzytv.ddns.net/stream/US-Fanduel-Sports-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="US: F1 Channel HD" tvg-logo="" group-title="Canale Sport",US: F1 Channel HD
+https://zzytv.ddns.net/stream/CA-DAZN-Ringside-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 1 HD" tvg-logo="" group-title="Canale Sport",CA: TSN 1 HD
+https://zzytv.ddns.net/stream/CA-TSN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 2 HD" tvg-logo="" group-title="Canale Sport",CA: TSN 2 HD
+https://zzytv.ddns.net/stream/CA-TSN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 3 HD" tvg-logo="" group-title="Canale Sport",CA: TSN 3 HD
+https://zzytv.ddns.net/stream/CA-TSN-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 4 HD" tvg-logo="" group-title="Canale Sport",CA: TSN 4 HD
+https://zzytv.ddns.net/stream/CA-TSN-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="CA: TSN 5 HD" tvg-logo="" group-title="Canale Sport",CA: TSN 5 HD
+https://zzytv.ddns.net/stream/CA-TSN-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="Australia FOX Sport 501 HD" tvg-logo="" group-title="Canale Sport",Australia FOX Sport 501 HD
+https://zzytv.ddns.net/stream/Australia-FOX-Sport-501-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="Australia FOX Sport 502 HD" tvg-logo="" group-title="Canale Sport",Australia FOX Sport 502 HD
+https://zzytv.ddns.net/stream/Australia-FOX-Sport-502-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="Australia FOX Sport 503 HD" tvg-logo="" group-title="Canale Sport",Australia FOX Sport 503 HD
+https://zzytv.ddns.net/stream/Australia-FOX-Sport-503-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="Australia FOX Sport 504 HD" tvg-logo="" group-title="Canale Sport",Australia FOX Sport 504 HD
+https://zzytv.ddns.net/stream/Australia-FOX-Sport-504-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="Australia FOX Sport 505 HD" tvg-logo="" group-title="Canale Sport",Australia FOX Sport 505 HD
+https://zzytv.ddns.net/stream/Australia-FOX-Sport-505-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="Australia FOX Sport 506 HD" tvg-logo="" group-title="Canale Sport",Australia FOX Sport 506 HD
+https://zzytv.ddns.net/stream/Australia-FOX-Sport-506-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="Australia FOX Sport 507 HD" tvg-logo="" group-title="Canale Sport",Australia FOX Sport 507 HD
+https://zzytv.ddns.net/stream/Australia-FOX-Sport-507-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 1 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 1 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 2 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 2 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 3 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 3 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 4 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 4 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 5 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 5 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 6 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 6 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-6-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 7 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 7 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-7-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 8 Premier League HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 8 Premier League HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-8-Premier-League-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="New Zealand Sky Sport 9 HD" tvg-logo="" group-title="Canale Sport",New Zealand Sky Sport 9 HD
+https://zzytv.ddns.net/stream/New-Zealand-Sky-Sport-9-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now Sports Premier League 1 HD" tvg-logo="" group-title="Canale Sport",HK: Now Sports Premier League 1 HD
+https://zzytv.ddns.net/stream/HK-Now-Sports-Premier-League-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now Sports Premier League 2 HD" tvg-logo="" group-title="Canale Sport",HK: Now Sports Premier League 2 HD
+https://zzytv.ddns.net/stream/HK-Now-Sports-Premier-League-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now Sports Premier League 3 HD" tvg-logo="" group-title="Canale Sport",HK: Now Sports Premier League 3 HD
+https://zzytv.ddns.net/stream/HK-Now-Sports-Premier-League-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now Sports Premier League 4 HD" tvg-logo="" group-title="Canale Sport",HK: Now Sports Premier League 4 HD
+https://zzytv.ddns.net/stream/1HK-Now-Sports-Premier-League-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now Sports Premier League 5 HD" tvg-logo="" group-title="Canale Sport",HK: Now Sports Premier League 5 HD
+https://zzytv.ddns.net/stream/HK-Now-Sports-Premier-League-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: HUB Premier 1 HD" tvg-logo="" group-title="Canale Sport",HK: HUB Premier 1 HD
+https://zzytv.ddns.net/stream/HK-HUB-Premier-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: HUB Premier 2 HD" tvg-logo="" group-title="Canale Sport",HK: HUB Premier 2 HD
+https://zzytv.ddns.net/stream/HK-HUB-Premier-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: HUB Premier 3 HD" tvg-logo="" group-title="Canale Sport",HK: HUB Premier 3 HD
+https://zzytv.ddns.net/stream/HK-HUB-Premier-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: HUB Premier 4 HD" tvg-logo="" group-title="Canale Sport",HK: HUB Premier 4 HD
+https://zzytv.ddns.net/stream/HK-HUB-Premier-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: HUB Premier 5 HD" tvg-logo="" group-title="Canale Sport",HK: HUB Premier 5 HD
+https://zzytv.ddns.net/stream/HK-HUB-Premier-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now BeIN 1 HD" tvg-logo="" group-title="Canale Sport",HK: Now BeIN 1 HD
+https://zzytv.ddns.net/stream/HK-Now-BeIN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now BeIN 2 HD" tvg-logo="" group-title="Canale Sport",HK: Now BeIN 2 HD
+https://zzytv.ddns.net/stream/HK-Now-BeIN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HK: Now BeIN 3 HD" tvg-logo="" group-title="Canale Sport",HK: Now BeIN 3 HD
+https://zzytv.ddns.net/stream/HK-Now-BeIN-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: AstroSuperSport Premier League 1 HD" tvg-logo="" group-title="Canale Sport",TH: AstroSuperSport Premier League 1 HD
+https://zzytv.ddns.net/stream/TH-AstroSuperSport-Premier-League-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: AstroSuperSport Premier League 2 HD" tvg-logo="" group-title="Canale Sport",TH: AstroSuperSport Premier League 2 HD
+https://zzytv.ddns.net/stream/TH-AstroSuperSport-Premier-League-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: AstroSuperSport Premier League 3 HD" tvg-logo="" group-title="Canale Sport",TH: AstroSuperSport Premier League 3 HD
+https://zzytv.ddns.net/stream/TH-AstroSuperSport-Premier-League-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: Hub Sport 1 HD" tvg-logo="" group-title="Canale Sport",TH: Hub Sport 1 HD
+https://zzytv.ddns.net/stream/TH-Hub-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: Hub Sport 2 HD" tvg-logo="" group-title="Canale Sport",TH: Hub Sport 2 HD
+https://zzytv.ddns.net/stream/TH-Hub-Sport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: Hub Sport 3 HD" tvg-logo="" group-title="Canale Sport",TH: Hub Sport 3 HD
+https://zzytv.ddns.net/stream/TH-Hub-Sport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: Hub Sport 4 HD" tvg-logo="" group-title="Canale Sport",TH: Hub Sport 4 HD
+https://zzytv.ddns.net/stream/TH-Hub-Sport-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="TH: Hub Sport 5 HD" tvg-logo="" group-title="Canale Sport",TH: Hub Sport 5 HD
+https://zzytv.ddns.net/stream/TH-Hub-Sport-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN SPORTS 1 HD" tvg-logo="" group-title="Canale Sport",FR: BEIN SPORTS 1 HD
+https://zzytv.ddns.net/stream/FR-BEIN-SPORTS-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN SPORTS 2 HD" tvg-logo="" group-title="Canale Sport",FR: BEIN SPORTS 2 HD
+https://zzytv.ddns.net/stream/FR-BEIN-SPORTS-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="FR: BEIN SPORTS 3 HD" tvg-logo="" group-title="Canale Sport",FR: BEIN SPORTS 3 HD
+https://zzytv.ddns.net/stream/FR-BEIN-SPORTS-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="FR: Ligue1+ 1 HD" tvg-logo="" group-title="Canale Sport",FR: Ligue1+ 1 HD
+https://zzytv.ddns.net/stream/FR-Ligue1-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: Movistar Deportes HD" tvg-logo="" group-title="Canale Sport",ES: Movistar Deportes HD
+https://zzytv.ddns.net/stream/ES-Movistar-Deportes-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: LIGA CAMPEONES HD" tvg-logo="" group-title="Canale Sport",ES: LIGA CAMPEONES HD
+https://zzytv.ddns.net/stream/ES-LIGA-CAMPEONES-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN FORMULA 1 HD" tvg-logo="" group-title="Canale Sport",ES: DAZN FORMULA 1 HD
+https://zzytv.ddns.net/stream/ES-DAZN-FORMULA-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: M+ LigaSpania HD" tvg-logo="" group-title="Canale Sport",ES: M+ LigaSpania HD
+https://zzytv.ddns.net/stream/ES-M-LigaSpania-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN LigaSpania HD" tvg-logo="" group-title="Canale Sport",ES: DAZN LigaSpania HD
+https://zzytv.ddns.net/stream/ES-DAZN-LigaSpania-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN 1 HD" tvg-logo="" group-title="Canale Sport",ES: DAZN 1 HD
+https://zzytv.ddns.net/stream/186-ES-DAZN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN 2 HD" tvg-logo="" group-title="Canale Sport",ES: DAZN 2 HD
+https://zzytv.ddns.net/stream/ES-DAZN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN 3 HD" tvg-logo="" group-title="Canale Sport",ES: DAZN 3 HD
+https://zzytv.ddns.net/stream/ES-DAZN-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT PREMIER LEAGUE HD" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT PREMIER LEAGUE HD
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-PREMIER-LEAGUE-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT TOP EVENT HD" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT TOP EVENT HD
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-TOP-EVENT-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT MIX HD" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT MIX HD
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-MIX-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT TENNIS HD" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT TENNIS HD
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-TENNIS-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT F1 HD" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT F1 HD
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-F1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA 4K" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT BUNDESLIGA 4K
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-BUNDESLIGA-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT BUNDESLIGA HD" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT BUNDESLIGA HD
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-BUNDESLIGA-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY SPORT AUSTRIA HD" tvg-logo="" group-title="Canale Sport",DE: SKY SPORT AUSTRIA HD
+https://zzytv.ddns.net/stream/DE-SKY-SPORT-AUSTRIA-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN 1  HD" tvg-logo="" group-title="Canale Sport",DE: DAZN 1  HD
+https://zzytv.ddns.net/stream/DE-DAZN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN 2  HD" tvg-logo="" group-title="Canale Sport",DE: DAZN 2  HD
+https://zzytv.ddns.net/stream/DE-DAZN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY BUNDESLIGA 1 HD Live Event" tvg-logo="" group-title="Canale Sport",DE: SKY BUNDESLIGA 1 HD Live Event
+https://zzytv.ddns.net/stream/DE-SKY-BUNDESLIGA-1-HD-Live-Event.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY BUNDESLIGA 2 HD Live Event" tvg-logo="" group-title="Canale Sport",DE: SKY BUNDESLIGA 2 HD Live Event
+https://zzytv.ddns.net/stream/DE-SKY-BUNDESLIGA-2-HD-Live-Event.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DE: SKY BUNDESLIGA 3 HD Live Event" tvg-logo="" group-title="Canale Sport",DE: SKY BUNDESLIGA 3 HD Live Event
+https://zzytv.ddns.net/stream/DE-SKY-BUNDESLIGA-3-HD-Live-Event.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN ZONA HD" tvg-logo="" group-title="Canale Sport",IT: DAZN ZONA HD
+https://zzytv.ddns.net/stream/IT-DAZN-ZONA-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT MIX HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT MIX HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-MIX-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT MAX HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT MAX HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-MAX-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT UNO HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT UNO HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-UNO-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT ARENA HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT ARENA HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-ARENA-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT TENNIS HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT TENNIS HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-TENNIS-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT F1 HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT F1 HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-F1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT FOOTBALL HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT FOOTBALL HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-FOOTBALL-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT MOTO GP HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT MOTO GP HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-MOTO-GP-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT NBA HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT NBA HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-NBA-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="IT: SKY SPORT CALCIO HD" tvg-logo="" group-title="Canale Sport",IT: SKY SPORT CALCIO HD
+https://zzytv.ddns.net/stream/IT-SKY-SPORT-CALCIO-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 1 HD" tvg-logo="" group-title="Canale Sport",PT: SPORT TV 1 HD
+https://zzytv.ddns.net/stream/PT-SPORT-TV-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 2 HD" tvg-logo="" group-title="Canale Sport",PT: SPORT TV 2 HD
+https://zzytv.ddns.net/stream/PT-SPORT-TV-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 3 HD" tvg-logo="" group-title="Canale Sport",PT: SPORT TV 3 HD
+https://zzytv.ddns.net/stream/PT-SPORT-TV-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 4 HD" tvg-logo="" group-title="Canale Sport",PT: SPORT TV 4 HD
+https://zzytv.ddns.net/stream/PT-SPORT-TV-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 5 HD" tvg-logo="" group-title="Canale Sport",PT: SPORT TV 5 HD
+https://zzytv.ddns.net/stream/PT-SPORT-TV-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: DAZN SPORTS 1 HD" tvg-logo="" group-title="Canale Sport",PT: DAZN SPORTS 1 HD
+https://zzytv.ddns.net/stream/PT-DAZN-SPORTS-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: DAZN SPORTS 2 HD" tvg-logo="" group-title="Canale Sport",PT: DAZN SPORTS 2 HD
+https://zzytv.ddns.net/stream/PT-DAZN-SPORTS-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: DAZN SPORTS 3 HD" tvg-logo="" group-title="Canale Sport",PT: DAZN SPORTS 3 HD
+https://zzytv.ddns.net/stream/PT-DAZN-SPORTS-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: DAZN SPORTS 4 HD" tvg-logo="" group-title="Canale Sport",PT: DAZN SPORTS 4 HD
+https://zzytv.ddns.net/stream/PT-DAZN-SPORTS-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="PT: DAZN SPORTS 5 HD" tvg-logo="" group-title="Canale Sport",PT: DAZN SPORTS 5 HD
+https://zzytv.ddns.net/stream/PT-DAZN-SPORTS-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG ESPN 1 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG ESPN 1 HD
+https://zzytv.ddns.net/stream/LAT-ARG-ESPN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG ESPN 2 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG ESPN 2 HD
+https://zzytv.ddns.net/stream/LAT-ARG-ESPN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG ESPN 3 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG ESPN 3 HD
+https://zzytv.ddns.net/stream/LAT-ARG-ESPN-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG ESPN 4 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG ESPN 4 HD
+https://zzytv.ddns.net/stream/LAT-ARG-ESPN-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG ESPN 5 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG ESPN 5 HD
+https://zzytv.ddns.net/stream/LAT-ARG-ESPN-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG Fox Sports 1 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG Fox Sports 1 HD
+https://zzytv.ddns.net/stream/LAT-ARG-Fox-Sports-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG Fox Sports 2 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG Fox Sports 2 HD
+https://zzytv.ddns.net/stream/LAT-ARG-Fox-Sports-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG Fox Sports 3 HD" tvg-logo="" group-title="Canale Sport",LAT: ARG Fox Sports 3 HD
+https://zzytv.ddns.net/stream/LAT-ARG-Fox-Sports-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: ARG TNT SPORTS HD" tvg-logo="" group-title="Canale Sport",LAT: ARG TNT SPORTS HD
+https://zzytv.ddns.net/stream/LAT-ARG-TNT-SPORTS-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX ESPN 1 HD" tvg-logo="" group-title="Canale Sport",LAT: MX ESPN 1 HD
+https://zzytv.ddns.net/stream/LAT-MX-ESPN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX ESPN 2 HD" tvg-logo="" group-title="Canale Sport",LAT: MX ESPN 2 HD
+https://zzytv.ddns.net/stream/LAT-MX-ESPN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX ESPN 3 HD" tvg-logo="" group-title="Canale Sport",LAT: MX ESPN 3 HD
+https://zzytv.ddns.net/stream/LAT-MX-ESPN-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX ESPN 4 HD" tvg-logo="" group-title="Canale Sport",LAT: MX ESPN 4 HD
+https://zzytv.ddns.net/stream/LAT-MX-ESPN-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX Fox Sports 1 HD" tvg-logo="" group-title="Canale Sport",LAT: MX Fox Sports 1 HD
+https://zzytv.ddns.net/stream/LAT-MX-Fox-Sports-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX Fox Sports 2 HD" tvg-logo="" group-title="Canale Sport",LAT: MX Fox Sports 2 HD
+https://zzytv.ddns.net/stream/LAT-MX-Fox-Sports-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX Fox Sports 3 HD" tvg-logo="" group-title="Canale Sport",LAT: MX Fox Sports 3 HD
+https://zzytv.ddns.net/stream/LAT-MX-Fox-Sports-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: MX TUDN HD" tvg-logo="" group-title="Canale Sport",LAT: MX TUDN HD
+https://zzytv.ddns.net/stream/LAT-MX-TUDN-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: COL ESPN 1 HD" tvg-logo="" group-title="Canale Sport",LAT: COL ESPN 1 HD
+https://zzytv.ddns.net/stream/LAT-COL-ESPN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: COL ESPN 2 HD" tvg-logo="" group-title="Canale Sport",LAT: COL ESPN 2 HD
+https://zzytv.ddns.net/stream/LAT-COL-ESPN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: COL Win Sports HD" tvg-logo="" group-title="Canale Sport",LAT: COL Win Sports HD
+https://zzytv.ddns.net/stream/LAT-COL-Win-Sports-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: COL Win Sports+ HD" tvg-logo="" group-title="Canale Sport",LAT: COL Win Sports+ HD
+https://zzytv.ddns.net/stream/LAT-COL-Win-Sports-HD-2.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: COL Directv Sports HD" tvg-logo="" group-title="Canale Sport",LAT: COL Directv Sports HD
+https://zzytv.ddns.net/stream/LAT-COL-Directv-Sports-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: COL Directv Sports 2 HD" tvg-logo="" group-title="Canale Sport",LAT: COL Directv Sports 2 HD
+https://zzytv.ddns.net/stream/LAT-COL-Directv-Sports-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: BRA ESPN 1 HD" tvg-logo="" group-title="Canale Sport",LAT: BRA ESPN 1 HD
+https://zzytv.ddns.net/stream/LAT-BRA-ESPN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="LAT: BRA ESPN 2 HD" tvg-logo="" group-title="Canale Sport",LAT: BRA ESPN 2 HD
+https://zzytv.ddns.net/stream/LAT-BRA-ESPN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 1 HD" tvg-logo="" group-title="Canale Sport",NL: ESPN 1 HD
+https://zzytv.ddns.net/stream/NL-ESPN-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 2 HD" tvg-logo="" group-title="Canale Sport",NL: ESPN 2 HD
+https://zzytv.ddns.net/stream/NL-ESPN-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 3 HD" tvg-logo="" group-title="Canale Sport",NL: ESPN 3 HD
+https://zzytv.ddns.net/stream/NL-ESPN-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: ESPN 4 HD" tvg-logo="" group-title="Canale Sport",NL: ESPN 4 HD
+https://zzytv.ddns.net/stream/NL-ESPN-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 1 HD" tvg-logo="" group-title="Canale Sport",NL: Ziggo Sport 1 HD
+https://zzytv.ddns.net/stream/NL-Ziggo-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 2 HD" tvg-logo="" group-title="Canale Sport",NL: Ziggo Sport 2 HD
+https://zzytv.ddns.net/stream/NL-Ziggo-Sport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 3 HD" tvg-logo="" group-title="Canale Sport",NL: Ziggo Sport 3 HD
+https://zzytv.ddns.net/stream/NL-Ziggo-Sport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 4 HD" tvg-logo="" group-title="Canale Sport",NL: Ziggo Sport 4 HD
+https://zzytv.ddns.net/stream/NL-Ziggo-Sport-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 5 HD" tvg-logo="" group-title="Canale Sport",NL: Ziggo Sport 5 HD
+https://zzytv.ddns.net/stream/NL-Ziggo-Sport-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NL: Ziggo Sport 6 HD" tvg-logo="" group-title="Canale Sport",NL: Ziggo Sport 6 HD
+https://zzytv.ddns.net/stream/NL-Ziggo-Sport-6-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR COSMOTE SPORT 1 HD" tvg-logo="" group-title="Canale Sport",GR COSMOTE SPORT 1 HD
+https://zzytv.ddns.net/stream/GR-COSMOTE-SPORT-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR COSMOTE SPORT 2 HD" tvg-logo="" group-title="Canale Sport",GR COSMOTE SPORT 2 HD
+https://zzytv.ddns.net/stream/GR-COSMOTE-SPORT-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR COSMOTE SPORT 3 HD" tvg-logo="" group-title="Canale Sport",GR COSMOTE SPORT 3 HD
+https://zzytv.ddns.net/stream/GR-COSMOTE-SPORT-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR COSMOTE SPORT 4 HD" tvg-logo="" group-title="Canale Sport",GR COSMOTE SPORT 4 HD
+https://zzytv.ddns.net/stream/GR-COSMOTE-SPORT-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR COSMOTE SPORT 5 HD" tvg-logo="" group-title="Canale Sport",GR COSMOTE SPORT 5 HD
+https://zzytv.ddns.net/stream/GR-COSMOTE-SPORT-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR  Nova Sports 1 HD" tvg-logo="" group-title="Canale Sport",GR  Nova Sports 1 HD
+https://zzytv.ddns.net/stream/GR-Nova-Sports-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR  Nova Sports 2 HD" tvg-logo="" group-title="Canale Sport",GR  Nova Sports 2 HD
+https://zzytv.ddns.net/stream/GR-Nova-Sports-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="GR  Nova Sports Premier League HD" tvg-logo="" group-title="Canale Sport",GR  Nova Sports Premier League HD
+https://zzytv.ddns.net/stream/GR-Nova-Sports-Premier-League-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NO: TV2 SPORT PREMIUM  HD" tvg-logo="" group-title="Canale Sport",NO: TV2 SPORT PREMIUM  HD
+https://zzytv.ddns.net/stream/NO-TV2-SPORT-PREMIUM-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="NO: V SPORT PREMIER LEAGUE" tvg-logo="" group-title="Canale Sport",NO: V SPORT PREMIER LEAGUE
+https://zzytv.ddns.net/stream/NO-V-SPORT-PREMIER-LEAGUE.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="DK: V SPORT ULTRA HD 4K HD" tvg-logo="" group-title="Canale Sport",DK: V SPORT ULTRA HD 4K HD
+https://zzytv.ddns.net/stream/DK-V-SPORT-ULTRA-HD-4K-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SW: V Sport Ultra 4K" tvg-logo="" group-title="Canale Sport",SW: V Sport Ultra 4K
+https://zzytv.ddns.net/stream/SW-V-Sport-Ultra-4K.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SW: V Sport Fotboll HD" tvg-logo="" group-title="Canale Sport",SW: V Sport Fotboll HD
+https://zzytv.ddns.net/stream/SW-V-Sport-Fotboll-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SW: V Sport Premium HD" tvg-logo="" group-title="Canale Sport",SW: V Sport Premium HD
+https://zzytv.ddns.net/stream/SW-V-Sport-Premium-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SW: TV4 Fotboll HD" tvg-logo="" group-title="Canale Sport",SW: TV4 Fotboll HD
+https://zzytv.ddns.net/stream/SW-TV4-Fotboll-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 1 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 1 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 2 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 2 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 3 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 3 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 4 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 4 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 5 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 5 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 6 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 6 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-6-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 7 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 7 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-7-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 8 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 8 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-8-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP 9 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP 9 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-9-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP EXTRA 1 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP EXTRA 1 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-EXTRA-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AR: BEIN SPORT VIP EXTRA 2 HD" tvg-logo="" group-title="Canale Sport",AR: BEIN SPORT VIP EXTRA 2 HD
+https://zzytv.ddns.net/stream/AR-BEIN-SPORT-VIP-EXTRA-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Arena Sport 1 HD" tvg-logo="" group-title="Canale Sport",HR: Arena Sport 1 HD
+https://zzytv.ddns.net/stream/HR-Arena-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Arena Sport 2 HD" tvg-logo="" group-title="Canale Sport",HR: Arena Sport 2 HD
+https://zzytv.ddns.net/stream/HR-Arena-Sport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Arena Sport 3 HD" tvg-logo="" group-title="Canale Sport",HR: Arena Sport 3 HD
+https://zzytv.ddns.net/stream/HR-Arena-Sport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Arena Sport 4 HD" tvg-logo="" group-title="Canale Sport",HR: Arena Sport 4 HD
+https://zzytv.ddns.net/stream/HR-Arena-Sport-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Arena Sport 5 HD" tvg-logo="" group-title="Canale Sport",HR: Arena Sport 5 HD
+https://zzytv.ddns.net/stream/HR-Arena-Sport-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Arena Sport 6 HD" tvg-logo="" group-title="Canale Sport",HR: Arena Sport 6 HD
+https://zzytv.ddns.net/stream/HR-Arena-Sport-6-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Arena Sport 7 HD" tvg-logo="" group-title="Canale Sport",HR: Arena Sport 7 HD
+https://zzytv.ddns.net/stream/HR-Arena-Sport-7-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Sport Klub 1 HD" tvg-logo="" group-title="Canale Sport",HR: Sport Klub 1 HD
+https://zzytv.ddns.net/stream/HR-Sport-Klub-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Sport Klub 2 HD" tvg-logo="" group-title="Canale Sport",HR: Sport Klub 2 HD
+https://zzytv.ddns.net/stream/HR-Sport-Klub-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Sport Klub 3 HD" tvg-logo="" group-title="Canale Sport",HR: Sport Klub 3 HD
+https://zzytv.ddns.net/stream/HR-Sport-Klub-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Sport Klub 4 HD" tvg-logo="" group-title="Canale Sport",HR: Sport Klub 4 HD
+https://zzytv.ddns.net/stream/HR-Sport-Klub-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="HR: Sport Klub 5 HD" tvg-logo="" group-title="Canale Sport",HR: Sport Klub 5 HD
+https://zzytv.ddns.net/stream/HR-Sport-Klub-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SE: Arena Sport 1 HD" tvg-logo="" group-title="Canale Sport",SE: Arena Sport 1 HD
+https://zzytv.ddns.net/stream/SE-Arena-Sport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SE: Arena Sport 2 HD" tvg-logo="" group-title="Canale Sport",SE: Arena Sport 2 HD
+https://zzytv.ddns.net/stream/SE-Arena-Sport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SE: Arena Sport 3 HD" tvg-logo="" group-title="Canale Sport",SE: Arena Sport 3 HD
+https://zzytv.ddns.net/stream/SE-Arena-Sport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SE: Arena Sport 4 HD" tvg-logo="" group-title="Canale Sport",SE: Arena Sport 4 HD
+https://zzytv.ddns.net/stream/SE-Arena-Sport-4-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="SE: Arena Sport 5 HD" tvg-logo="" group-title="Canale Sport",SE: Arena Sport 5 HD
+https://zzytv.ddns.net/stream/SE-Arena-Sport-5-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AL Supersport 1 HD" tvg-logo="" group-title="Canale Sport",AL Supersport 1 HD
+https://zzytv.ddns.net/stream/AL-Supersport-1-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AL Supersport 2 HD" tvg-logo="" group-title="Canale Sport",AL Supersport 2 HD
+https://zzytv.ddns.net/stream/AL-Supersport-2-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AL Supersport 3 HD" tvg-logo="" group-title="Canale Sport",AL Supersport 3 HD
+https://zzytv.ddns.net/stream/AL-Supersport-3-HD.ts?token=zzytv
+
+#EXTINF:-1 tvg-id="" tvg-name="AL Supersport 4 HD" tvg-logo="" group-title="Canale Sport",AL Supersport 4 HD
+https://zzytv.ddns.net/stream/AL-Supersport-4-HD.ts?token=zzytv
+
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Realitatea Sportiva" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/02/Realitatea_Sportiv%C4%83_Old.png" group-title="Canale Sport",Realitatea Sportiva
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="" tvg-name="Arena Sport 1" tvg-logo="https://upload.wikimedia.org/wikipedia/hr/archive/d/dd/20241010191010%21ArenaSport2019.png" group-title="Canale Sport",Arena Sport 1
