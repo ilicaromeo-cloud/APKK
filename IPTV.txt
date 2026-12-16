@@ -65,22 +65,22 @@ https://flash1.bogulus1.cfd/realy/usergenrx0j3qt.m3u8|User-Agent=Mozilla/5.0 (Wi
 https://thor1.syndula001.cfd/prnews/usergenx2klq7rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="B1 TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/B1_TV_logo.svg/1280px-B1_TV_logo.svg.png" group-title="Romania",B1 TV
-https://saruman1.tharen001.cfd/b1/usergenrnd840zwl3m.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://saruman1.tharen001.cfd/&verifypeer=false&Referer=https://saruman1.tharen001.cfd/
+https://cdn.sharkan.shop/b1/usergenrnd840zwl3m.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.sharkan.shop/&verifypeer=false&Referer=https://cdn.sharkan.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="Euronews" tvg-logo="https://staticcyl.euronews.com/wp-content/uploads/2022/06/logo-euronews-romania-horizontal-white-on-blue-rgb-01.png" group-title="Romania",Euronews
-https://thor1.syndula1.cfd/ernews/usergenx6vkj8aqrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/ernews/usergenx6vkj8aqrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="Digi 24" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/digi.jpg" group-title="Romania",Digi 24
 https://flash1.bogulus1.cfd/news/usergenrk91a4gt.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://flash1.bogulus1.cfd/&verifypeer=false&Referer=https://flash1.bogulus1.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/cnn.jpg" group-title="Romania",CNN
-https://thor1.syndula1.cfd/cienen/usergenrx8ofzq1kr.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/cienen/usergenrx8ofzq1kr.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="BBC News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/1280px-BBC_News_2022_%28Alt%29.svg.png" group-title="Romania",BBC News
-https://arwen1.panaka001.cfd/bibinews/usergenz2b0ekd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://arwen1.panaka001.cfd/&verifypeer=false&Referer=https://arwen1.panaka001.cfd/
+https://cdn.doloresmanga.xyz/bibinews/usergenz2b0ekwei0d.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.doloresmanga.xyz/&verifypeer=false&Referer=https://cdn.doloresmanga.xyz/
 
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 1" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/dg1.jpg" group-title="Romania",Digi Sport 1
-https://kuruk1.xn--okq6e.shop/kuk1/usergendx419snx12kdgwqrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://kuruk1.xn--okq6e.shop/&verifypeer=false&Referer=https://kuruk1.xn--okq6e.shop/
+https://cdn.akamaisqli.site/duku1/usergendlk0tas9clc-got.htm|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.akamaisqli.site/&verifypeer=false&Referer=https://cdn.akamaisqli.site/
 
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 2" tvg-logo="https://tvron.ro/default/webp/4738-digi-sport-2.webp" group-title="Romania",Digi Sport 2
 https://kuruk1.xn--okq6e.shop/kuk2/usergendx0ul1ltsDx9lgcdwqrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://kuruk1.xn--okq6e.shop/&verifypeer=false&Referer=https://kuruk1.xn--okq6e.shop/
