@@ -29,7 +29,7 @@ https://thor1.syndula001.cfd/tevere3/usergenx4klq9qrnd.m3u8||User-Agent=Mozilla/
 https://ultra3.ronanx001.shop/porky/high/usergenx7240lrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://ultra3.ronanx001.shop/&verifypeer=false&Referer=https://ultra3.ronanx001.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="Antena 1" tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png" group-title="Romania",Antena 1
-https://cdn.doqor1zuke.store/ahai/usergen980aq34rnd0aligql.htm|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.doqor1zuke.store/&verifypeer=false&Referer=https://cdn.doqor1zuke.store/
+https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Kanal D" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/ChatGPT-Image-May-31-2026-11_44_11-AM.png" group-title="Romania",Kanal D
 https://cdn.doloresmanga.xyz/dcanalyd/usergenkofsv0s4x0fd9548g.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.doloresmanga.xyz/&verifypeer=false&Referer=https://cdn.doloresmanga.xyz/
