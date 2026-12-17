@@ -40,6 +40,24 @@ window.dateCamatarii = `
   <a href="https://vidmoly.org/embed-itsxh0zbbxyu.html">Sezonul 2 Episodul 1</a>
   <em>Sezonul 2 Episodul 1</em>
 </div>
+
+<div class="item">
+  <img src="https://www.themoviedb.org/t/p/w600_and_h900_face/m2N08g1l1nniOQX993EEKuv2R9N.jpg" alt="Sezonul 2 Episodul 2" />
+  <a href="https://vidmoly.org/embed-irpwe4izn99u.html">Sezonul 2 Episodul 2</a>
+  <em>Sezonul 2 Episodul 2</em>
+</div>
+
+<div class="item">
+  <img src="https://www.themoviedb.org/t/p/w600_and_h900_face/m2N08g1l1nniOQX993EEKuv2R9N.jpg" alt="Camatarii Dincolo de poveste" />
+  <a href="https://vidmoly.org/embed-lf0kvqpp4tsd.html">Camatarii Dincolo de poveste</a>
+  <em>Camatarii Dincolo de poveste</em>
+</div>
+
+<div class="item">
+  <img src="https://www.themoviedb.org/t/p/w600_and_h900_face/m2N08g1l1nniOQX993EEKuv2R9N.jpg" alt="Sezonul 2 Episodul 3" />
+  <a href="https://vidmoly.org/embed-hociz57190sz.html">Sezonul 2 Episodul 3</a>
+  <em>Sezonul 2 Episodul 3</em>
+</div>
 `;
 
 
