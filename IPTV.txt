@@ -79,17 +79,21 @@ https://thor1.syndula001.cfd/cienen/usergenrx8ofzq1kr.m3u8|User-Agent=Mozilla/5.
 #EXTINF:-1 tvg-id="" tvg-name="BBC News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/1280px-BBC_News_2022_%28Alt%29.svg.png" group-title="Romania",BBC News
 https://cdn.doloresmanga.xyz/bibinews/usergenz2b0ekwei0d.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.doloresmanga.xyz/&verifypeer=false&Referer=https://cdn.doloresmanga.xyz/
 
+
+
+
+
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 1" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/dg1.jpg" group-title="Romania",Digi Sport 1
-https://cdn.akamaisqli.site/duku1/usergendlk0tas9clc-got.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.akamaisqli.site/&verifypeer=false&Referer=https://cdn.akamaisqli.site/
+https://zzytv.ddns.net/stream/RO-Digi-Sport-1-HD.ts?token=zzytv
 
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 2" tvg-logo="https://tvron.ro/default/webp/4738-digi-sport-2.webp" group-title="Romania",Digi Sport 2
-https://cdn.akamaisqli.site/duku2/usergendx0ul3ltsfs04gLc-got.htm|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.akamaisqli.site/&verifypeer=false&Referer=https://cdn.akamaisqli.site/
+https://zzytv.ddns.net/stream/RO-Digi-Sport-2-HD.ts?token=zzytv
 
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 3" tvg-logo="https://tvron.ro/ch300x182/digisport-3.webp" group-title="Romania",Digi Sport 3
-https://pulse1.sanseny001.shop/kuk3/usergendxt1v7slq2rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://pulse1.sanseny001.shop/&verifypeer=false&Referer=https://pulse1.sanseny001.shop
+https://zzytv.ddns.net/stream/RO-Digi-Sport-3-HD.ts?token=zzytv
 
 #EXTINF:-1 tvg-id="" tvg-name="Digi Sport 4" tvg-logo="https://tvron.ro/ch300x182/digisport-4.webp" group-title="Romania",Digi Sport 4
-https://pulse1.xn--x2rv05jjkg.shop/kuk4/usergendlg1ks0t2n.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://kuruk1.xn--okq6e.shop/&verifypeer=false&Referer=https://kuruk1.xn--okq6e.shop/
+https://zzytv.ddns.net/stream/RO-Digi-Sport-4-HD.ts?token=zzytv
 
 #EXTINF:-1 tvg-id="" tvg-name="PRO ARENA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Pro_Arena.png" group-title="Romania",PRO ARENA
 https://arwen1.panaka001.cfd/Prx/usergenrnvdfki42man4l.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://arwen1.panaka001.cfd/&verifypeer=false&Referer=https://arwen1.panaka001.cfd/
