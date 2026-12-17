@@ -99,7 +99,7 @@ https://zzytv.ddns.net/stream/RO-Digi-Sport-4-HD.ts?token=zzytv
 https://arwen1.panaka001.cfd/Prx/usergenrnvdfki42man4l.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://arwen1.panaka001.cfd/&verifypeer=false&Referer=https://arwen1.panaka001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="Prima Sport 1" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-prima-sport-1-2769.png" group-title="Romania",Prima Sport 1
-https://cdn.online1234.shop/puk1/usergenrx0cir20ilt-got.htm|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.online1234.shop/&verifypeer=false&Referer=https://cdn.online1234.shop/
+http://91.235.165.117:8001/play/a07x/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Prima Sport 2" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a9/Prima_Sport_2_%282022-.n.v.%29.png" group-title="Romania",Prima Sport 2
 https://iron1.xn--x2rw19a.space/puk2/usergenrnd0clv03fyt.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://iron1.xn--x2rw19a.space/&verifypeer=false&Referer=https://iron1.xn--x2rw19a.space/
