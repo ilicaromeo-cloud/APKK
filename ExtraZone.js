@@ -11,7 +11,7 @@ window.dateExtraZoneItems = [
     id: 'ez-trafic', 
     title: 'Trafic', 
     badge: '★ Episoade Integrale', 
-    img: 'https://romyiptv.do.am/APK/logo/trafic.webp', 
+    img: 'https://static.cinemagia.ro/img/resize/db/movie/33/28/051/trafic-472995l-600x0-w-5e689c25.jpg', 
     jsUrl: 'https://romyiptv.do.am/APK/trafic/trafic.js' 
   },
   { 
@@ -39,28 +39,28 @@ window.dateExtraZoneItems = [
     id: 'ez-filmeanimate', 
     title: 'Filme Animate', 
     badge: '★ Filme Animate Dublate In Limba Română', 
-    img: 'https://romyiptv.do.am/APK/logo/filmeanimate.jpg', 
+    img: 'https://img.magnific.com/premium-vector/play-button_648765-3844.jpg', 
     jsUrl: 'https://romyiptv.do.am/APK/filmeanimate.js' 
   },
   { 
     id: 'ez-filmedublate', 
     title: 'Filme Dublate', 
     badge: '★ Limba Română', 
-    img: 'https://romyiptv.do.am/APK/logo/filmedublate.jpg', 
+    img: 'https://img.magnific.com/premium-vector/play-button_648765-3844.jpg', 
     jsUrl: 'https://romyiptv.do.am/APK/filmedublate.js' 
   },
   { 
     id: 'ez-filmesubtitrate', 
     title: 'Filme Subtitrate', 
     badge: '★ Subtitrat în Română', 
-    img: 'https://romyiptv.do.am/APK/logo/ChatGPT_Image_Jul_13-2026-08_49_27_PM.jpg', 
+    img: 'https://img.magnific.com/premium-vector/play-button_648765-3844.jpg', 
     jsUrl: 'https://romyiptv.do.am/APK/filmesubtitrate.js' 
   },
   { 
     id: 'ez-serialestraine', 
     title: 'Seriale Straine', 
     badge: '★ Subtitrate în Română', 
-    img: 'https://romyiptv.do.am/APK/logo/Jul_14-2026-06_09_41_PM.jpg', 
+    img: 'https://img.magnific.com/premium-vector/play-button_648765-3844.jpg', 
     special: 'seriale_straine' // Pentru a apela funcția ta specială existentă
   },
   { 
