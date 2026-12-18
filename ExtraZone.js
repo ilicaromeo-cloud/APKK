@@ -57,13 +57,6 @@ window.dateExtraZoneItems = [
     jsUrl: 'https://romyiptv.do.am/APK/filmesubtitrate.js' 
   },
   { 
-    id: 'ez-serialestraine', 
-    title: 'Seriale Straine', 
-    badge: '★ Subtitrate în Română', 
-    img: 'https://img.magnific.com/premium-vector/play-button_648765-3844.jpg', 
-    special: 'seriale_straine' // Pentru a apela funcția ta specială existentă
-  },
-  { 
     id: 'ez-reelshort', 
     title: 'Reel-Short', 
     badge: '★ Filme verticale scurte în română — catalog curat cu subtitrare și calitate HD.', 
