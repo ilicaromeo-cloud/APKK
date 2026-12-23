@@ -58,6 +58,12 @@ window.dateCamatarii = `
   <a href="https://vidmoly.org/embed-hociz57190sz.html">Sezonul 2 Episodul 3</a>
   <em>Sezonul 2 Episodul 3</em>
 </div>
+
+<div class="item">
+  <img src="https://www.themoviedb.org/t/p/w600_and_h900_face/m2N08g1l1nniOQX993EEKuv2R9N.jpg" alt="Sezonul 2 Episodul 4" />
+  <a href="https://vidmoly.org/embed-hdeifzizhwfr.html">Sezonul 2 Episodul 4</a>
+  <em>Sezonul 2 Episodul 4</em>
+</div>
 `;
 
 
