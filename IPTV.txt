@@ -157,22 +157,22 @@ https://cdn.sharkan.shop/hap/usergenrnd2gd3ogS7bdfjskd.m3u8||User-Agent=Mozilla/
 https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax001.shop/&verifypeer=false&Referer=https://atlantida1.aquax001.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="Dizi" tvg-logo="https://dizi.com/wp-content/uploads/2020/07/cropped-timeless-dizi-channel-without-logo-1.png" group-title="Romania",Dizi
-https://atlantida1.aquax1.cfd/dizy/usergendlk0tas9c.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax1.cfd/&verifypeer=false&Referer=https://atlantida1.aquax1.cfd/
+https://atlantida1.aquax001.shop/dizy/usergendlk0tas9c.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax001.shop/&verifypeer=false&Referer=https://atlantida1.aquax001.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="FilmNow" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/8/8a/Film_Now_%282018-.n.v.%29.png" group-title="Romania",FilmNow
-https://thor1.syndula1.cfd/df/usergendlg1ks0t2n.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="Epic Drama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/53/Epic-Drama-TV.jpg" group-title="Romania",Epic Drama
-https://atlantida1.aquax1.cfd/epi/usergendxt1v8klq6rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax1.cfd/&verifypeer=false&Referer=https://atlantida1.aquax1.cfd/
+https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax001.shop/&verifypeer=false&Referer=https://atlantida1.aquax001.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="AMC" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/amc.jpg" group-title="Romania",AMC
-https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://saruman1.tharen001.cfd/&verifypeer=false&Referer=https://saruman1.tharen001.cfd/
+https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.sharkan.shop/&verifypeer=false&Referer=https://cdn.sharkan.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="SkyShowTime 1" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/sky1.jpg" group-title="Romania",SkyShowTime 1
-https://thor1.syndula1.cfd/schi1/usergendxn430rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/schi1/usergendxn430rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="SkyShowTime 2" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/sky2.jpg" group-title="Romania",SkyShowTime 2
-https://thor1.syndula1.cfd/schi2/usergendxj85trnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/schi2/usergendxj85trnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="AXN" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/AX.jpg" group-title="Romania",AXN
 https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cronos.mangora1.cfd/&verifypeer=false&Referer=https://cronos.mangora1.cfd/
