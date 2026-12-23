@@ -120,24 +120,11 @@ https://zzytv.ddns.net/stream/RO-Prima-Sport-3-HD.ts?token=zzytv
 #EXTINF:-1 tvg-id="" tvg-name="Prima Sport 4" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/primas4.jpg" group-title="Romania",Prima Sport 4
 https://zzytv.ddns.net/stream/RO-Prima-Sport-4-HD.ts?token=zzytv
 
-
-#EXTINF:-1 tvg-id="" tvg-name="Prima PPV1" tvg-logo="https://tvron.me/default/webp/6454-ppv-1.webp" group-title="Romania",Prima PPV1
-https://pulse1.xn--x2rv05jjkg.shop/puki1/usergendx6kal0r2bsm.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://pulse1.xn--x2rv05jjkg.shop/&verifypeer=false&Referer=https://pulse1.xn--x2rv05jjkg.shop/
-
-#EXTINF:-1 tvg-id="" tvg-name="Prima PPV2" tvg-logo="https://cool-tv.net/default/webp/634523-ppv-2.webp" group-title="Romania",Prima PPV2
-https://pulse1.xn--x2rv05jjkg.shop/puki2/usergendxpk2s6utg0l.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://pulse1.xn--x2rv05jjkg.shop/&verifypeer=false&Referer=https://pulse1.xn--x2rv05jjkg.shop/
-
-#EXTINF:-1 tvg-id="" tvg-name="Sport Extra" tvg-logo="https://staticeu.sweet.tv/images/cache/channel_icons/BCHAWIBC/1422-sport-extra-hd.png" group-title="Romania",Sport Extra
-https://saruman1.tharen001.cfd/sextra/usergenq8eo0q.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://saruman1.tharen001.cfd/&verifypeer=false&Referer=https://saruman1.tharen001.cfd/
-
-#EXTINF:-1 tvg-id="" tvg-name="Eurosport 1" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/euro1.jpg" group-title="Romania",Eurosport 1
-https://kuk1.xn--p3t879bdya.online/er01/usergendx0slkgx7dqrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://kuk1.xn--p3t879bdya.online/&verifypeer=false&Referer=https://kuk1.xn--p3t879bdya.online/
-
-#EXTINF:-1 tvg-id="" tvg-name="Eurosport 2" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/euro2.jpg" group-title="Romania",Eurosport 2
-https://kuk1.xn--p3t879bdya.online/er02/usergenje3x9dqrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://kuk1.xn--p3t879bdya.online/&verifypeer=false&Referer=https://kuk1.xn--p3t879bdya.online/
+#EXTINF:-1 tvg-id="" tvg-name="UHD: Eurosport 4K" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2015/11/14120517/Eurosport-logo-symbol.png" group-title="Canale Sport",Eurosport 4K
+https://zzytv.ddns.net/stream/RO UHD-Eurosport-4K.ts?token=zzytv
 
 #EXTINF:-1 tvg-id="" tvg-name="TVR Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/1280px-TVR_Sport_Logo_2023.svg.png" group-title="Romania",TVR Sport
-https://atlantida1.aquax1.cfd/tivisp/usergendl3f9xgfm1s.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax1.cfd/&verifypeer=false&Referer=https://atlantida1.aquax1.cfd/
+https://atlantida1.aquax001.shop/tivisp/usergendl3f9xgfm1s.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax001.shop/&verifypeer=false&Referer=https://atlantida1.aquax001.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="PRO CINEMA" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a9/Pro_Cinema_%282022-.n.v.%29.png" group-title="Romania",PRO CINEMA
 https://saruman1.tharen001.cfd/porkynema/usergenrnd0ek16an4l.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://saruman1.tharen001.cfd/&verifypeer=false&Referer=https://saruman1.tharen001.cfd/
