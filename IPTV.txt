@@ -127,16 +127,16 @@ https://zzytv.ddns.net/stream/RO UHD-Eurosport-4K.ts?token=zzytv
 https://atlantida1.aquax001.shop/tivisp/usergendl3f9xgfm1s.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax001.shop/&verifypeer=false&Referer=https://atlantida1.aquax001.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="PRO CINEMA" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/a/a9/Pro_Cinema_%282022-.n.v.%29.png" group-title="Romania",PRO CINEMA
-https://saruman1.tharen001.cfd/porkynema/usergenrnd0ek16an4l.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://saruman1.tharen001.cfd/&verifypeer=false&Referer=https://saruman1.tharen001.cfd/
+https://cdn.sharkan.shop/porkynema/usergenrnd0ek16ane0rfkew4l.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.sharkan.shop/&verifypeer=false&Referer=https://cdn.sharkan.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="Viasat Kino" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/kio.jpg" group-title="Romania",Viasat Kino
 https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://flash1.bogulus1.cfd/&verifypeer=false&Referer=https://flash1.bogulus1.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="HBO" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/hbo.jpg" group-title="Romania",HBO
-https://thor1.syndula1.cfd/h1/usergendx172s9rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="HBO 2" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/hbo2.jpg" group-title="Romania",HBO 2
-https://onyx1.mofta1.cfd/h2/usergendxn430rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://onyx1.mofta1.cfd/&verifypeer=false&Referer=https://onyx1.mofta1.cfd/
+https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://onyx1.mofta001.cfd/&verifypeer=false&Referer=https://onyx1.mofta001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="HBO 3" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/hbo3.jpg" group-title="Romania",HBO 3
 https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://galandriel1.thobias001.cfd/&verifypeer=false&Referer=https://galandriel1.thobias001.cfd/
@@ -145,7 +145,7 @@ https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8|User-Agent=Mozilla/
 https://alpha1.cool-itv.com/acasa/usergenx3e7g4rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://alpha1.cool-itv.com/&verifypeer=false&Referer=https://alpha1.cool-itv.com/
 
 #EXTINF:-1 tvg-id="" tvg-name="ACASA GOLD" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/acasa-gold.jpg" group-title="Romania",ACASA GOLD
-https://thor1.syndula1.cfd/gold/usergendxt638rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
+https://thor1.syndula001.cfd/gold/usergendxt638rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula001.cfd/&verifypeer=false&Referer=https://thor1.syndula001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="DIVA" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/diva.jpg" group-title="Romania",DIVA
 https://thor1.syndula1.cfd/diva/usergenm48Qhxrnd.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://thor1.syndula1.cfd/&verifypeer=false&Referer=https://thor1.syndula1.cfd/
