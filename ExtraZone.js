@@ -30,7 +30,7 @@ window.dateExtraZoneItems = [
   },
   { 
     id: 'ez-camatarii', 
-    title: 'Cămătarii Sezonul 1', 
+    title: 'Cămătarii', 
     badge: '★ Documentar Online', 
     img: 'https://media.themoviedb.org/t/p/w300_and_h450_face/m2N08g1l1nniOQX993EEKuv2R9N.jpg', 
     jsUrl: 'https://romyiptv.do.am/APK/Camatarii/camatarii.js' 
