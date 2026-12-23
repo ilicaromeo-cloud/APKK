@@ -178,10 +178,10 @@ https://thor1.syndula001.cfd/schi2/usergendxj85trnd.m3u8|User-Agent=Mozilla/5.0 
 https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cronos.mangora1.cfd/&verifypeer=false&Referer=https://cronos.mangora1.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="AXN Black" tvg-logo="https://axn.ro/wp-content/uploads/2024/10/axn_black_spec.png" group-title="Romania",AXN Black
-https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://saruman1.tharen001.cfd/&verifypeer=false&Referer=https://saruman1.tharen001.cfd/
+https://cdn.sharkan.shop/axyblack/usergenrxi6s93hs2.m3u8||User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.sharkan.shop/&verifypeer=false&Referer=https://cdn.sharkan.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="AXN White" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/AXWhite.jpg" group-title="Romania",AXN White
-https://onyx1.mofta1.cfd/axwhite/usergenx23rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://onyx1.mofta1.cfd/&verifypeer=false&Referer=https://onyx1.mofta1.cfd/
+https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://onyx1.mofta001.cfd/&verifypeer=false&Referer=https://onyx1.mofta001.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="AXN Spin" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/AXSpi.jpg" group-title="Romania",AXN Spin
 https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cronos.mangora1.cfd/&verifypeer=false&Referer=https://cronos.mangora1.cfd/
@@ -196,7 +196,7 @@ https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8|User-Agent=Mozilla/5
 https://flash1.bogulus1.cfd/boly/usergenr9j8s2t.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://flash1.bogulus1.cfd/&verifypeer=false&Referer=https://flash1.bogulus1.cfd/
 
 #EXTINF:-1 tvg-id="" tvg-name="Comedy Central" tvg-logo="https://documentarys.do.am/2026/TV/rds/logo/comedychael.jpg" group-title="Romania",Comedy Central
-https://saruman1.tharen001.cfd/comedi/usergenrx7zo1kr.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://saruman1.tharen001.cfd/&verifypeer=false&Referer=https://saruman1.tharen001.cfd/
+https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://cdn.sharkan.shop/&verifypeer=false&Referer=https://cdn.sharkan.shop/
 
 #EXTINF:-1 tvg-id="" tvg-name="FilmBox" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/45/Filmbox_pl.png" group-title="Romania",FilmBox
 https://atlantida1.aquax1.cfd/fboz/usergendx7tc9brnd.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0&Origin=https://atlantida1.aquax1.cfd/&verifypeer=false&Referer=https://atlantida1.aquax1.cfd/
